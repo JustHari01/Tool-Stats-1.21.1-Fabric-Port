@@ -15,7 +15,7 @@ Minecraft 1.21 removed the numeric level from the `Tier` API. The port maps vani
 
 ## Configuration and tags
 
-The config is created at `config/toolstats.json`. The original item tags remain under `data/toolstats/tags/items/` and can be extended by data packs or other mods.
+The config is created at `config/toolstats.json`. The original item tags remain under `data/toolstats/tags/item/` and can be extended by data packs or other mods.
 
 ## Build
 
